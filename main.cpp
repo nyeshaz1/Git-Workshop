@@ -6,8 +6,9 @@ int main() {
     Auth systemAuth;
 
     // BUG: Hardcoded bypass. 
-    // Fix: Change to `bool isLoggedIn = systemAuth.login("admin", "secret");`
-    bool isLoggedIn = true; 
+     //Fix:Change to ` hhhhhhhhiiiiiiiiiii `
+      bool isLoggedIn = systemAuth.login("admin", "secret");
+    //bool isLoggedIn = true; 
 
     if (isLoggedIn) {
         std::cout << "Access Granted. Welcome to the dashboard!" << std::endl;
